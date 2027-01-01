@@ -19,7 +19,6 @@
 - 🔬 Interested in **generative models, large language models, 3D/4D reconstruction and world models**
 - 🧭 Lately: how radiance fields behave when inputs are imperfect (e.g. noisy camera poses), and making evaluation metrics measure what they claim to
 - 🔭 Going forward: combining generative models with 3D/4D reconstruction
-- 🏆 ICM 2024 Honorable Mention · China Sensor Innovation Competition 2024, National 2nd Prize · Smart Car team captain @ HIT
 
 ## Featured
 
