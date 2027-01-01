@@ -16,9 +16,9 @@
 ## About me
 
 - 🎓 M.S. in Electronic Information at **Shanghai Jiao Tong University** (2025–); B.Eng. in IntelliSense Engineering at **Harbin Institute of Technology** (2021–2025)
-- 🔬 Interested in **generative models, large language models, 3D/4D reconstruction and world models**
-- 🧭 Lately: how radiance fields behave when inputs are imperfect (e.g. noisy camera poses), and making evaluation metrics measure what they claim to
-- 🔭 Going forward: combining generative models with 3D/4D reconstruction
+- 🔬 Interested in **Code to X, large language models and generative models**
+- 🧭 Lately: working on **3D coding**
+- 🔭 Going forward: building my research around **Code to X**
 
 ## Featured
 
