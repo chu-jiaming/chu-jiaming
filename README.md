@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://chu-jiaming.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Jiaming+Chu+%F0%9F%91%8B;M.S.+student+%40+Shanghai+Jiao+Tong+University;Research+interest%3A+Code+to+X;LLMs+%C2%B7+Generative+Models" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Jiaming+Chu+%F0%9F%91%8B;M.S.+student+%40+Shanghai+Jiao+Tong+University;Research+interest%3A+Code+to+X;LLMs+%C2%B7+Generative+Models+%C2%B7+3D%2F4D+Reconstruction" alt="Typing SVG" />
 </a>
 
 <p>
@@ -16,7 +16,7 @@
 ## About me
 
 - 🎓 M.S. in Electronic Information at **Shanghai Jiao Tong University** (2025–); B.Eng. in IntelliSense Engineering at **Harbin Institute of Technology** (2021–2025)
-- 🔬 Interested in **Code to X, large language models and generative models**
+- 🔬 Interested in **Code to X, large language models, generative models and 3D/4D reconstruction**
 - 🧭 Lately: working on **3D coding**
 - 🔭 Going forward: building my research around **Code to X**
 
