@@ -18,7 +18,7 @@
 - 🎓 M.S. in Electronic Information at **Shanghai Jiao Tong University** (2025–); B.Eng. in IntelliSense Engineering at **Harbin Institute of Technology** (2021–2025)
 - 🔬 Interested in **Code to X, large language models, generative models and 3D/4D reconstruction**
 - 🧭 Lately: working on **3D coding**
-- 🔭 Going forward: building my research around **Code to X**
+- 🔭 Going forward: building my research around **AIGC**
 
 ## Featured
 
