@@ -31,32 +31,6 @@
 | [**qingzhou**](https://github.com/chu-jiaming/qingzhou) | Code for the National University Students Intelligent Car Race (C++). |
 | [**dotfiles**](https://github.com/chu-jiaming/dotfiles) | My macOS development setup. |
 
-## Tech stack
-
-**Languages**<br/>
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![MATLAB](https://img.shields.io/badge/-MATLAB-E16737?style=flat-square&logo=mathworks&logoColor=white)
-![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-
-**ML & Vision**<br/>
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**3D Vision**<br/>
-![COLMAP](https://img.shields.io/badge/-COLMAP-555555?style=flat-square)
-![3DGS](https://img.shields.io/badge/-3DGS-555555?style=flat-square)
-![NeRF](https://img.shields.io/badge/-NeRF-555555?style=flat-square)
-
-**Tools**<br/>
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![ROS](https://img.shields.io/badge/-ROS-22314E?style=flat-square&logo=ros&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Conda](https://img.shields.io/badge/-Conda-44A833?style=flat-square&logo=anaconda&logoColor=white)
-![uv](https://img.shields.io/badge/-uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
-
 ## GitHub stats
 
 <div align="center">
